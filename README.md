@@ -1,5 +1,9 @@
-# SCENE: A Scenario Completion Benchmark for Measuring Social Bias in Large Language Models
+# [SCENE: A Scenario Completion Benchmark for Measuring Social Bias in Large Language Models](https://aclanthology.org/2026.findings-emnlp.1092/)
+
 Official repository for **SCENE: A Scenario Completion Benchmark for Measuring Social Bias in Large Language Models**, accepted to **Findings of EMNLP 2026**.
+
+[![Paper on ACL Anthology](https://img.shields.io/badge/ACL%20Anthology-Paper-red.svg)](https://aclanthology.org/2026.findings-emnlp.1092/)
+[![Project Page](https://img.shields.io/badge/Project-Page-blue?logo=github)](https://dsail-skku.github.io/SCENE-EMNLP-2026/)
 
 > **Release status:** The detailed code, benchmark data, and evaluation scripts will be uploaded in a future update.
 
