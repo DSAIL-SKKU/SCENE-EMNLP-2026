@@ -97,4 +97,29 @@ The detailed implementation, SCENE dataset, evaluation scripts, prompts, and usa
 
 ## Citation
 
-The BibTeX entry will be added after publication.
+```bibtex
+@inproceedings{kang-etal-2026-scene,
+    title = "{SCENE}: A Scenario Completion Benchmark for Measuring Social Bias in Large Language Models",
+    author = "Kang, Migyeong  and
+      Jung, Aecheon  and
+      Jang, Eunchae  and
+      Kim, Minseok  and
+      Sundar, S. Shyam  and
+      Hong, Sungeun  and
+      Choi, YunSeok  and
+      Han, Jinyoung",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.1092/",
+    doi = "10.18653/2026.findings-emnlp.1092",
+    pages = "23126--23148",
+    ISBN = "979-8-89176-462-0"
+}
+```
